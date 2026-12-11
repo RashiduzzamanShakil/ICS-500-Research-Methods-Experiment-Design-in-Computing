@@ -1,0 +1,16 @@
+,Mean AUC drop,SD
+Pork,0.2625,0.0346
+Daily water intake,0.0271,0.0106
+Sea fish,0.017,0.0094
+Hypertension,0.0122,0.0088
+Processed meat,0.0118,0.0063
+Age,0.0089,0.0084
+Education background,0.0053,0.0083
+Body Size,0.005,0.0053
+Poultry,0.0045,0.0056
+Mutton,0.0024,0.0056
+River fish,0.002,0.005
+Organ meat,0.0017,0.0064
+Gender,-0.0006,0.0044
+Diabetes,-0.0013,0.0048
+Beef,-0.0025,0.0053

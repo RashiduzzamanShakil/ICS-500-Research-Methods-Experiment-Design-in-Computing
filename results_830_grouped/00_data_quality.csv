@@ -1,0 +1,17 @@
+,Unique values,Min,Max,Missing (raw)
+Gender,2,0,1,0
+Age,6,2,7,0
+Body Size,4,1,4,0
+Education background,5,1,5,0
+Hypertension,2,0,1,0
+Diabetes,2,0,1,0
+Kidney stone status,2,0,1,0
+Daily water intake,5,1,5,0
+Pork,4,1,4,0
+Beef,4,1,4,0
+Mutton,4,1,4,0
+Poultry,4,1,4,0
+Processed meat,4,1,4,0
+Organ meat,4,1,4,0
+River fish,4,1,4,0
+Sea fish,4,1,4,0

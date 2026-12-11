@@ -1,0 +1,4 @@
+Model,Predictors (k),Apparent AUC,Validated AUC (grouped CV),Validated AUC SD,Optimism
+"LR, base covariates only",7,0.705,0.6945,0.0572,0.0105
+"LR, per-level dietary terms",15,0.8124,0.7942,0.0504,0.0182
+"LR, categorical dietary terms (original-study style)",31,0.8614,0.8294,0.0431,0.032

@@ -1,0 +1,9 @@
+,Adjusted OR (Model B),p (FDR),OR direction,Significant (FDR < 0.05),Mean |SHAP|,SHAP rank among diet,SHAP direction,Permutation AUC drop,Directions agree
+Pork,3.9192,0.0,↑ risk,True,0.1887,1,↑ risk,0.2625,True
+Sea fish,0.6789,0.0095,↓ risk,True,0.0344,2,↓ risk,0.017,True
+Processed meat,1.2633,0.1968,↑ risk,False,0.027,3,↑ risk,0.0118,True
+River fish,0.8826,0.5163,↓ risk,False,0.0144,4,↓ risk,0.002,True
+Mutton,0.9632,0.889,↓ risk,False,0.0141,5,↓ risk,0.0024,True
+Organ meat,0.8969,0.5163,↓ risk,False,0.0138,6,↓ risk,0.0017,True
+Poultry,0.8504,0.5089,↓ risk,False,0.0138,7,↓ risk,0.0045,True
+Beef,1.0106,0.9392,↑ risk,False,0.0129,8,↓ risk,-0.0025,False

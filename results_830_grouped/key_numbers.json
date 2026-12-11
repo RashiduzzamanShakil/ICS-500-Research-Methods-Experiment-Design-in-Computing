@@ -1,0 +1,511 @@
+{
+  "protocol": {
+    "drop_duplicates": false,
+    "grouped_split": true,
+    "outer_cv": "10x5",
+    "inner_cv": 5,
+    "seed": 42
+  },
+  "data": {
+    "n": 830,
+    "n_stone": 299,
+    "n_no_stone": 531,
+    "exact_duplicate_rows_raw": 24,
+    "unique_predictor_patterns": 805
+  },
+  "split": {
+    "n_train": 664,
+    "n_test": 166,
+    "n_test_stone": 58,
+    "test_rows_with_train_twin": 0
+  },
+  "comparison_original_study": {
+    "original_reported_apparent_auc": 0.869,
+    "apparent_vs_validated": {
+      "LR, base covariates only": {
+        "Predictors (k)": 7.0,
+        "Apparent AUC": 0.705,
+        "Validated AUC (grouped CV)": 0.6945,
+        "Validated AUC SD": 0.0572,
+        "Optimism": 0.0105
+      },
+      "LR, per-level dietary terms": {
+        "Predictors (k)": 15.0,
+        "Apparent AUC": 0.8124,
+        "Validated AUC (grouped CV)": 0.7942,
+        "Validated AUC SD": 0.0504,
+        "Optimism": 0.0182
+      },
+      "LR, categorical dietary terms (original-study style)": {
+        "Predictors (k)": 31.0,
+        "Apparent AUC": 0.8614,
+        "Validated AUC (grouped CV)": 0.8294,
+        "Validated AUC SD": 0.0431,
+        "Optimism": 0.032
+      }
+    },
+    "categorical_lr_nested_cv_auc": 0.8303,
+    "categorical_lr_nested_cv_sd": 0.0492,
+    "categorical_lr_test_auc": 0.8608,
+    "categorical_lr_test_auc_ci": "0.803-0.909",
+    "categorical_lr_best_C": 0.1,
+    "head_to_head": {
+      "RF, full features": {
+        "Nested-CV AUC (model)": 0.879025,
+        "Nested-CV AUC (categorical LR)": 0.830286,
+        "CV ΔAUC": 0.048739,
+        "CV ΔAUC CI low": 0.02589,
+        "CV ΔAUC CI high": 0.071588,
+        "CV p (corrected)": 8.5e-05,
+        "Test AUC (model)": 0.881705,
+        "Test AUC (categorical LR)": 0.860792,
+        "Test ΔAUC": 0.020913,
+        "DeLong p": 0.316903
+      },
+      "LR, per-level full features": {
+        "Nested-CV AUC (model)": 0.788884,
+        "Nested-CV AUC (categorical LR)": 0.830286,
+        "CV ΔAUC": -0.041402,
+        "CV ΔAUC CI low": -0.067773,
+        "CV ΔAUC CI high": -0.015032,
+        "CV p (corrected)": 0.002742,
+        "Test AUC (model)": 0.820722,
+        "Test AUC (categorical LR)": 0.860792,
+        "Test ΔAUC": -0.04007,
+        "DeLong p": 0.152843
+      }
+    }
+  },
+  "rq1": {
+    "model_A": {
+      "Pork": {
+        "OR": 3.7924,
+        "lo": 2.9588,
+        "hi": 4.8609,
+        "p_fdr": 0.0
+      },
+      "Beef": {
+        "OR": 0.9939,
+        "lo": 0.7936,
+        "hi": 1.2448,
+        "p_fdr": 0.9577
+      },
+      "Mutton": {
+        "OR": 0.9582,
+        "lo": 0.7716,
+        "hi": 1.1899,
+        "p_fdr": 0.8081
+      },
+      "Poultry": {
+        "OR": 0.9574,
+        "lo": 0.7628,
+        "hi": 1.2015,
+        "p_fdr": 0.8081
+      },
+      "Processed meat": {
+        "OR": 1.2694,
+        "lo": 1.0262,
+        "hi": 1.5702,
+        "p_fdr": 0.0744
+      },
+      "Organ meat": {
+        "OR": 0.9267,
+        "lo": 0.7493,
+        "hi": 1.1462,
+        "p_fdr": 0.7726
+      },
+      "River fish": {
+        "OR": 0.904,
+        "lo": 0.7231,
+        "hi": 1.1302,
+        "p_fdr": 0.7515
+      },
+      "Sea fish": {
+        "OR": 0.7251,
+        "lo": 0.5844,
+        "hi": 0.8996,
+        "p_fdr": 0.014
+      }
+    },
+    "model_B": {
+      "Pork": {
+        "OR": 3.9192,
+        "lo": 3.0397,
+        "hi": 5.0531,
+        "p_fdr": 0.0
+      },
+      "Beef": {
+        "OR": 1.0106,
+        "lo": 0.7711,
+        "hi": 1.3245,
+        "p_fdr": 0.9392
+      },
+      "Mutton": {
+        "OR": 0.9632,
+        "lo": 0.7424,
+        "hi": 1.2497,
+        "p_fdr": 0.889
+      },
+      "Poultry": {
+        "OR": 0.8504,
+        "lo": 0.6435,
+        "hi": 1.1238,
+        "p_fdr": 0.5089
+      },
+      "Processed meat": {
+        "OR": 1.2633,
+        "lo": 0.9778,
+        "hi": 1.6323,
+        "p_fdr": 0.1968
+      },
+      "Organ meat": {
+        "OR": 0.8969,
+        "lo": 0.7008,
+        "hi": 1.1478,
+        "p_fdr": 0.5163
+      },
+      "River fish": {
+        "OR": 0.8826,
+        "lo": 0.6827,
+        "hi": 1.1411,
+        "p_fdr": 0.5163
+      },
+      "Sea fish": {
+        "OR": 0.6789,
+        "lo": 0.5288,
+        "hi": 0.8716,
+        "p_fdr": 0.0095
+      }
+    },
+    "LR_test": {
+      "chi2": 152.8558,
+      "df": 8,
+      "p": 4.972044712919035e-29
+    },
+    "pseudoR2_base": 0.0939,
+    "pseudoR2_full": 0.2348,
+    "AIC_base": 998.9813,
+    "AIC_full": 862.1254,
+    "nonlinear_items": [
+      "Pork",
+      "Processed meat",
+      "Sea fish"
+    ]
+  },
+  "rq2_cv": {
+    "LR": {
+      "AUC_base": 0.6894,
+      "AUC_full": 0.7889,
+      "dAUC": 0.0995,
+      "dAUC_lo": 0.059,
+      "dAUC_hi": 0.14,
+      "folds_improved_pct": 100.0,
+      "p": 9.61154963336497e-06
+    },
+    "KNN": {
+      "AUC_base": 0.6762,
+      "AUC_full": 0.8147,
+      "dAUC": 0.1385,
+      "dAUC_lo": 0.0872,
+      "dAUC_hi": 0.1898,
+      "folds_improved_pct": 100.0,
+      "p": 1.7692423845784027e-06
+    },
+    "SVM": {
+      "AUC_base": 0.6857,
+      "AUC_full": 0.8513,
+      "dAUC": 0.1655,
+      "dAUC_lo": 0.1169,
+      "dAUC_hi": 0.2142,
+      "folds_improved_pct": 100.0,
+      "p": 1.193644245113474e-08
+    },
+    "RF": {
+      "AUC_base": 0.6909,
+      "AUC_full": 0.879,
+      "dAUC": 0.1881,
+      "dAUC_lo": 0.1485,
+      "dAUC_hi": 0.2277,
+      "folds_improved_pct": 100.0,
+      "p": 9.218042035194273e-13
+    },
+    "XGBoost": {
+      "AUC_base": 0.6827,
+      "AUC_full": 0.8627,
+      "dAUC": 0.18,
+      "dAUC_lo": 0.1348,
+      "dAUC_hi": 0.2253,
+      "folds_improved_pct": 100.0,
+      "p": 1.8963593875618572e-10
+    }
+  },
+  "rq2_cv_sd_full": {
+    "LR": 0.059,
+    "KNN": 0.0615,
+    "SVM": 0.0422,
+    "RF": 0.0403,
+    "XGBoost": 0.0453
+  },
+  "rq2_test": {
+    "LR|Base (no diet)": {
+      "AUC": 0.7078,
+      "AUC 95% CI": "0.622–0.791",
+      "Accuracy": 0.6386,
+      "Balanced accuracy": 0.6145,
+      "Sensitivity": 0.5345,
+      "Specificity": 0.6944,
+      "Precision": 0.4844,
+      "F1": 0.5082,
+      "Brier": 0.2196
+    },
+    "KNN|Base (no diet)": {
+      "AUC": 0.6864,
+      "AUC 95% CI": "0.602–0.767",
+      "Accuracy": 0.6747,
+      "Balanced accuracy": 0.5704,
+      "Sensitivity": 0.2241,
+      "Specificity": 0.9167,
+      "Precision": 0.5909,
+      "F1": 0.325,
+      "Brier": 0.2094
+    },
+    "SVM|Base (no diet)": {
+      "AUC": 0.7116,
+      "AUC 95% CI": "0.629–0.791",
+      "Accuracy": 0.6988,
+      "Balanced accuracy": 0.6328,
+      "Sensitivity": 0.4138,
+      "Specificity": 0.8519,
+      "Precision": 0.6,
+      "F1": 0.4898,
+      "Brier": 0.1998
+    },
+    "RF|Base (no diet)": {
+      "AUC": 0.7255,
+      "AUC 95% CI": "0.643–0.803",
+      "Accuracy": 0.6807,
+      "Balanced accuracy": 0.6269,
+      "Sensitivity": 0.4483,
+      "Specificity": 0.8056,
+      "Precision": 0.5532,
+      "F1": 0.4952,
+      "Brier": 0.2172
+    },
+    "XGBoost|Base (no diet)": {
+      "AUC": 0.7185,
+      "AUC 95% CI": "0.637–0.797",
+      "Accuracy": 0.6988,
+      "Balanced accuracy": 0.6687,
+      "Sensitivity": 0.569,
+      "Specificity": 0.7685,
+      "Precision": 0.569,
+      "F1": 0.569,
+      "Brier": 0.2119
+    },
+    "LR|Full (with diet)": {
+      "AUC": 0.8207,
+      "AUC 95% CI": "0.749–0.885",
+      "Accuracy": 0.7771,
+      "Balanced accuracy": 0.7728,
+      "Sensitivity": 0.7586,
+      "Specificity": 0.787,
+      "Precision": 0.6567,
+      "F1": 0.704,
+      "Brier": 0.19
+    },
+    "KNN|Full (with diet)": {
+      "AUC": 0.7511,
+      "AUC 95% CI": "0.673–0.823",
+      "Accuracy": 0.6988,
+      "Balanced accuracy": 0.6448,
+      "Sensitivity": 0.4655,
+      "Specificity": 0.8241,
+      "Precision": 0.587,
+      "F1": 0.5192,
+      "Brier": 0.1993
+    },
+    "SVM|Full (with diet)": {
+      "AUC": 0.8702,
+      "AUC 95% CI": "0.808–0.922",
+      "Accuracy": 0.8313,
+      "Balanced accuracy": 0.8185,
+      "Sensitivity": 0.7759,
+      "Specificity": 0.8611,
+      "Precision": 0.75,
+      "F1": 0.7627,
+      "Brier": 0.1341
+    },
+    "RF|Full (with diet)": {
+      "AUC": 0.8817,
+      "AUC 95% CI": "0.825–0.929",
+      "Accuracy": 0.8133,
+      "Balanced accuracy": 0.7886,
+      "Sensitivity": 0.7069,
+      "Specificity": 0.8704,
+      "Precision": 0.7455,
+      "F1": 0.7257,
+      "Brier": 0.1351
+    },
+    "XGBoost|Full (with diet)": {
+      "AUC": 0.8857,
+      "AUC 95% CI": "0.828–0.934",
+      "Accuracy": 0.8133,
+      "Balanced accuracy": 0.8126,
+      "Sensitivity": 0.8103,
+      "Specificity": 0.8148,
+      "Precision": 0.7015,
+      "F1": 0.752,
+      "Brier": 0.1348
+    }
+  },
+  "rq2_delong": {
+    "LR": {
+      "dAUC": 0.1129,
+      "dAUC_lo": 0.0291,
+      "dAUC_hi": 0.1995,
+      "p": 0.009745388308021746,
+      "H2_met": true
+    },
+    "KNN": {
+      "dAUC": 0.0647,
+      "dAUC_lo": -0.028,
+      "dAUC_hi": 0.157,
+      "p": 0.1867664207266898,
+      "H2_met": false
+    },
+    "SVM": {
+      "dAUC": 0.1586,
+      "dAUC_lo": 0.0781,
+      "dAUC_hi": 0.238,
+      "p": 0.00018986134115551914,
+      "H2_met": true
+    },
+    "RF": {
+      "dAUC": 0.1562,
+      "dAUC_lo": 0.084,
+      "dAUC_hi": 0.2307,
+      "p": 3.984733424689563e-05,
+      "H2_met": true
+    },
+    "XGBoost": {
+      "dAUC": 0.1672,
+      "dAUC_lo": 0.0968,
+      "dAUC_hi": 0.2408,
+      "p": 9.938448377113692e-06,
+      "H2_met": true
+    }
+  },
+  "rq2_ablation": {
+    "LR|Full without pork": {
+      "AUC": 0.6885,
+      "CI": "0.596–0.779",
+      "p_vs_base": 0.39071478524274983
+    },
+    "KNN|Full without pork": {
+      "AUC": 0.6165,
+      "CI": "0.519–0.704",
+      "p_vs_base": 0.14226696040504272
+    },
+    "SVM|Full without pork": {
+      "AUC": 0.7138,
+      "CI": "0.629–0.796",
+      "p_vs_base": 0.9652333652887609
+    },
+    "RF|Full without pork": {
+      "AUC": 0.7468,
+      "CI": "0.663–0.825",
+      "p_vs_base": 0.5410489715724489
+    },
+    "XGBoost|Full without pork": {
+      "AUC": 0.7313,
+      "CI": "0.646–0.809",
+      "p_vs_base": 0.7159786727421138
+    },
+    "LR|Base + pork only": {
+      "AUC": 0.8211,
+      "CI": "0.746–0.888",
+      "p_vs_base": 0.013524923918977087
+    },
+    "KNN|Base + pork only": {
+      "AUC": 0.8229,
+      "CI": "0.758–0.880",
+      "p_vs_base": 0.001050138633035212
+    },
+    "SVM|Base + pork only": {
+      "AUC": 0.8211,
+      "CI": "0.749–0.882",
+      "p_vs_base": 0.015432783005276476
+    },
+    "RF|Base + pork only": {
+      "AUC": 0.8698,
+      "CI": "0.815–0.917",
+      "p_vs_base": 0.00044886226963709863
+    },
+    "XGBoost|Base + pork only": {
+      "AUC": 0.8727,
+      "CI": "0.819–0.919",
+      "p_vs_base": 7.090056387155404e-05
+    }
+  },
+  "best_model": {
+    "name": "RF",
+    "cv_auc": 0.879,
+    "test_auc": 0.8817,
+    "test_auc_ci": "0.825–0.929",
+    "base_test_auc": 0.7255,
+    "base_test_auc_ci": "0.643–0.803",
+    "confusion_matrix [[TN,FP],[FN,TP]]": [
+      [
+        94,
+        14
+      ],
+      [
+        17,
+        41
+      ]
+    ]
+  },
+  "rq3": {
+    "diet_shap_share_pct": 64.0942,
+    "shap_share_pct": {
+      "Pork": 37.9168,
+      "Daily water intake": 11.3803,
+      "Sea fish": 6.9027,
+      "Hypertension": 6.6182,
+      "Processed meat": 5.4334,
+      "Diabetes": 4.4471,
+      "Education background": 4.3237,
+      "Age": 4.2313,
+      "River fish": 2.8934,
+      "Mutton": 2.8323,
+      "Organ meat": 2.7657,
+      "Poultry": 2.7655,
+      "Beef": 2.5844,
+      "Body Size": 2.4698,
+      "Gender": 2.4353
+    },
+    "perm_auc_drop": {
+      "Pork": 0.2625,
+      "Daily water intake": 0.0271,
+      "Sea fish": 0.017,
+      "Hypertension": 0.0122,
+      "Processed meat": 0.0118,
+      "Age": 0.0089,
+      "Education background": 0.0053,
+      "Body Size": 0.005,
+      "Poultry": 0.0045,
+      "Mutton": 0.0024,
+      "River fish": 0.002,
+      "Organ meat": 0.0017,
+      "Gender": -0.0006,
+      "Diabetes": -0.0013,
+      "Beef": -0.0025
+    },
+    "spearman_rho": 0.8333,
+    "spearman_p": 0.0102,
+    "direction_agree": "7/8",
+    "direction_disagree_items": [
+      "Beef"
+    ]
+  }
+}

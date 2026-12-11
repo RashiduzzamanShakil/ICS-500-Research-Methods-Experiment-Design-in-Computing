@@ -1,0 +1,11 @@
+Model,Feature set,Test AUC,95% CI,Base AUC,Full AUC,DeLong p vs Base
+LR,Full without pork,0.6885,0.596–0.779,0.7078,0.8207,0.3907
+KNN,Full without pork,0.6165,0.519–0.704,0.6864,0.7511,0.1423
+SVM,Full without pork,0.7138,0.629–0.796,0.7116,0.8702,0.9652
+RF,Full without pork,0.7468,0.663–0.825,0.7255,0.8817,0.541
+XGBoost,Full without pork,0.7313,0.646–0.809,0.7185,0.8857,0.716
+LR,Base + pork only,0.8211,0.746–0.888,0.7078,0.8207,0.0135
+KNN,Base + pork only,0.8229,0.758–0.880,0.6864,0.7511,0.0011
+SVM,Base + pork only,0.8211,0.749–0.882,0.7116,0.8702,0.0154
+RF,Base + pork only,0.8698,0.815–0.917,0.7255,0.8817,0.0004
+XGBoost,Base + pork only,0.8727,0.819–0.919,0.7185,0.8857,0.0001

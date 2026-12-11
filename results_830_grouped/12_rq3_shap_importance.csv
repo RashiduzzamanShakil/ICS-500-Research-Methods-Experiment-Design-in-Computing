@@ -1,0 +1,16 @@
+,Mean |SHAP|,Direction (Spearman rho),Rank (all),Group,Share of total (%)
+Pork,0.1887,0.7968,1,Diet,37.9168
+Daily water intake,0.0566,-0.9019,2,Demographic/health,11.3803
+Sea fish,0.0344,-0.8265,3,Diet,6.9027
+Hypertension,0.0329,0.6392,4,Demographic/health,6.6182
+Processed meat,0.027,0.3893,5,Diet,5.4334
+Diabetes,0.0221,0.3233,6,Demographic/health,4.4471
+Education background,0.0215,0.5158,7,Demographic/health,4.3237
+Age,0.0211,-0.3325,8,Demographic/health,4.2313
+River fish,0.0144,-0.562,9,Diet,2.8934
+Mutton,0.0141,-0.0697,10,Diet,2.8323
+Organ meat,0.0138,-0.4151,11,Diet,2.7657
+Poultry,0.0138,-0.0421,12,Diet,2.7655
+Beef,0.0129,-0.15,13,Diet,2.5844
+Body Size,0.0123,0.4865,14,Demographic/health,2.4698
+Gender,0.0121,0.6456,15,Demographic/health,2.4353

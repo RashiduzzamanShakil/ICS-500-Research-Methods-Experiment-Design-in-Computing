@@ -1,0 +1,59 @@
+,Group,Variable,Category,"No stone, n (%)","Stone, n (%)",p (chi-square),p (Mann-Whitney)
+0,Demographic,Gender,0,187 (35.2),86 (28.8),0.0683,
+1,Demographic,,1,344 (64.8),213 (71.2),,
+2,Demographic,Age,2,38 (7.2),16 (5.4),0.627,0.259
+3,Demographic,,3,49 (9.2),25 (8.4),,
+4,Demographic,,4,100 (18.8),59 (19.7),,
+5,Demographic,,5,174 (32.8),89 (29.8),,
+6,Demographic,,6,100 (18.8),69 (23.1),,
+7,Demographic,,7,70 (13.2),41 (13.7),,
+8,Demographic,Body Size,1,30 (5.6),19 (6.4),0.379,0.203
+9,Demographic,,2,274 (51.6),138 (46.2),,
+10,Demographic,,3,183 (34.5),109 (36.5),,
+11,Demographic,,4,44 (8.3),33 (11.0),,
+12,Demographic,Education background,1,6 (1.1),7 (2.3),0.608,0.49
+13,Demographic,,2,114 (21.5),61 (20.4),,
+14,Demographic,,3,65 (12.2),41 (13.7),,
+15,Demographic,,4,194 (36.5),112 (37.5),,
+16,Demographic,,5,152 (28.6),78 (26.1),,
+17,Health/lifestyle,Hypertension,No,470 (88.5),225 (75.3),1.1e-06,
+18,Health/lifestyle,,Yes,61 (11.5),74 (24.7),,
+19,Health/lifestyle,Diabetes,No,519 (97.7),264 (88.3),3.89e-08,
+20,Health/lifestyle,,Yes,12 (2.3),35 (11.7),,
+21,Health/lifestyle,Daily water intake,1,27 (5.1),49 (16.4),5.6e-10,1.16e-10
+22,Health/lifestyle,,2,132 (24.9),95 (31.8),,
+23,Health/lifestyle,,3,210 (39.5),110 (36.8),,
+24,Health/lifestyle,,4,130 (24.5),34 (11.4),,
+25,Health/lifestyle,,5,32 (6.0),11 (3.7),,
+26,Diet (meat/fish),Pork,1,11 (2.1),16 (5.4),3.4e-47,2.26e-36
+27,Diet (meat/fish),,2,370 (69.7),49 (16.4),,
+28,Diet (meat/fish),,3,118 (22.2),171 (57.2),,
+29,Diet (meat/fish),,4,32 (6.0),63 (21.1),,
+30,Diet (meat/fish),Beef,1,17 (3.2),14 (4.7),0.212,0.506
+31,Diet (meat/fish),,2,285 (53.7),165 (55.2),,
+32,Diet (meat/fish),,3,196 (36.9),94 (31.4),,
+33,Diet (meat/fish),,4,33 (6.2),26 (8.7),,
+34,Diet (meat/fish),Mutton,1,49 (9.2),41 (13.7),0.142,0.694
+35,Diet (meat/fish),,2,344 (64.8),175 (58.5),,
+36,Diet (meat/fish),,3,107 (20.2),61 (20.4),,
+37,Diet (meat/fish),,4,31 (5.8),22 (7.4),,
+38,Diet (meat/fish),Poultry,1,7 (1.3),12 (4.0),0.0764,0.896
+39,Diet (meat/fish),,2,210 (39.5),111 (37.1),,
+40,Diet (meat/fish),,3,263 (49.5),143 (47.8),,
+41,Diet (meat/fish),,4,51 (9.6),33 (11.0),,
+42,Diet (meat/fish),Processed meat,1,72 (13.6),50 (16.7),2.65e-05,0.0108
+43,Diet (meat/fish),,2,340 (64.0),141 (47.2),,
+44,Diet (meat/fish),,3,98 (18.5),88 (29.4),,
+45,Diet (meat/fish),,4,21 (4.0),20 (6.7),,
+46,Diet (meat/fish),Organ meat,1,100 (18.8),65 (21.7),0.763,0.41
+47,Diet (meat/fish),,2,336 (63.3),183 (61.2),,
+48,Diet (meat/fish),,3,68 (12.8),35 (11.7),,
+49,Diet (meat/fish),,4,27 (5.1),16 (5.4),,
+50,Diet (meat/fish),River fish,1,49 (9.2),32 (10.7),0.705,0.71
+51,Diet (meat/fish),,2,312 (58.8),164 (54.8),,
+52,Diet (meat/fish),,3,143 (26.9),85 (28.4),,
+53,Diet (meat/fish),,4,27 (5.1),18 (6.0),,
+54,Diet (meat/fish),Sea fish,1,102 (19.2),101 (33.8),6.05e-05,0.000203
+55,Diet (meat/fish),,2,331 (62.3),150 (50.2),,
+56,Diet (meat/fish),,3,75 (14.1),36 (12.0),,
+57,Diet (meat/fish),,4,23 (4.3),12 (4.0),,
